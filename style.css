@@ -1,0 +1,80 @@
+html {
+    scroll-behavior: smooth;
+}
+section {
+    scroll-margin-top: 80px;
+}
+
+
+
+header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+#logo {
+    margin-left: 30px;
+}
+
+.hero-card {
+    width: 100%;
+    min-height: 500px;
+
+    background-image: url("./images/hero\ section.avif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* .hero-card .card-img-overlay {
+    background-color: rgba(0, 0, 0, 0.4);
+} */
+
+@media (max-width: 991px) {
+    .hero-card {
+        min-height: 400px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .hero-card {
+        height: 350px;
+    }
+
+    .hero-card h1 {
+        font-size: 23px;
+    }
+
+    .hero-card h2 {
+        font-size: 18px;
+    }
+
+    .hero-card p {
+        font-size: 13px;
+    }
+
+}
+
+/* Product and Category Card Images */
+
+.card-img-top {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Product Cards */
+.card {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+
+
